@@ -1,4 +1,3 @@
-Welcome to the clinical-data-analyses-pages wiki!
 # Clinical Data Analyses
 **By Abadio Costa-Junior**
 
